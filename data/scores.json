@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:22:41.518Z",
+ "updated": "2026-11-30T13:50:26.712Z",
  "season": 2026,
  "currentWeek": 12,
  "weeks": {
@@ -2493,8 +2493,8 @@
    {
     "id": "401873091",
     "date": "2026-11-29T21:25Z",
-    "status": "live",
-    "detail": "2:00 - 4th",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "SF",
      "score": 20
@@ -2507,15 +2507,15 @@
    {
     "id": "401873086",
     "date": "2026-11-30T01:20Z",
-    "status": "upcoming",
-    "detail": "11/29 - 8:20 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "CLE",
-     "score": null
+     "score": 13
     },
     "away": {
      "team": "LV",
-     "score": null
+     "score": 16
     }
    },
    {
