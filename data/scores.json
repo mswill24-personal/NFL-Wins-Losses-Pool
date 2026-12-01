@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:50:26.712Z",
+ "updated": "2026-12-01T05:50:23.424Z",
  "season": 2026,
  "currentWeek": 12,
  "weeks": {
@@ -2521,15 +2521,15 @@
    {
     "id": "401873094",
     "date": "2026-12-01T01:15Z",
-    "status": "upcoming",
-    "detail": "11/30 - 8:15 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "TB",
-     "score": null
+     "score": 20
     },
     "away": {
      "team": "CAR",
-     "score": null
+     "score": 38
     }
    }
   ]
