@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:29:08.905Z",
+ "updated": "2026-12-04T04:25:37.211Z",
  "season": 2026,
  "currentWeek": 13,
  "weeks": {
@@ -2537,15 +2537,15 @@
    {
     "id": "401873096",
     "date": "2026-12-04T01:15Z",
-    "status": "upcoming",
-    "detail": "12/3 - 8:15 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "LAR",
-     "score": null
+     "score": 10
     },
     "away": {
      "team": "KC",
-     "score": null
+     "score": 17
     }
    },
    {
