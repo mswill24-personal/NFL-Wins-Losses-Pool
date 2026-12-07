@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:18:35.433Z",
+ "updated": "2026-12-07T13:38:38.149Z",
  "season": 2026,
  "currentWeek": 13,
  "weeks": {
@@ -2677,8 +2677,8 @@
    {
     "id": "401873106",
     "date": "2026-12-06T21:25Z",
-    "status": "live",
-    "detail": "4:54 - 4th",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "MIN",
      "score": 30
@@ -2691,8 +2691,8 @@
    {
     "id": "401873105",
     "date": "2026-12-06T21:25Z",
-    "status": "live",
-    "detail": "2:56 - 4th",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "NE",
      "score": 26
@@ -2705,15 +2705,15 @@
    {
     "id": "401873107",
     "date": "2026-12-07T01:20Z",
-    "status": "upcoming",
-    "detail": "12/6 - 8:20 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "PIT",
-     "score": null
+     "score": 13
     },
     "away": {
      "team": "HOU",
-     "score": null
+     "score": 10
     }
    },
    {
