@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:38:38.149Z",
+ "updated": "2026-12-08T04:26:12.463Z",
  "season": 2026,
  "currentWeek": 13,
  "weeks": {
@@ -2719,15 +2719,15 @@
    {
     "id": "401873108",
     "date": "2026-12-08T01:15Z",
-    "status": "upcoming",
-    "detail": "12/7 - 8:15 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "SEA",
-     "score": null
+     "score": 36
     },
     "away": {
      "team": "DAL",
-     "score": null
+     "score": 10
     }
    }
   ]
