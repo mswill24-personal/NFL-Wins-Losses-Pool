@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:51:36.198Z",
+ "updated": "2026-12-11T05:55:42.213Z",
  "season": 2026,
  "currentWeek": 14,
  "weeks": {
@@ -2735,15 +2735,15 @@
    {
     "id": "401873109",
     "date": "2026-12-11T01:15Z",
-    "status": "upcoming",
-    "detail": "12/10 - 8:15 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "NE",
-     "score": null
+     "score": 9
     },
     "away": {
      "team": "MIN",
-     "score": null
+     "score": 10
     }
    },
    {
