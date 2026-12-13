@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:55:42.213Z",
+ "updated": "2026-12-13T21:46:45.149Z",
  "season": 2026,
  "currentWeek": 14,
  "weeks": {
@@ -2749,169 +2749,169 @@
    {
     "id": "401873119",
     "date": "2026-12-13T18:00Z",
-    "status": "upcoming",
-    "detail": "12/13 - 1:00 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "CIN",
-     "score": null
+     "score": 30
     },
     "away": {
      "team": "KC",
-     "score": null
+     "score": 20
     }
    },
    {
     "id": "401873110",
     "date": "2026-12-13T18:00Z",
-    "status": "upcoming",
-    "detail": "12/13 - 1:00 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "CLE",
-     "score": null
+     "score": 27
     },
     "away": {
      "team": "ATL",
-     "score": null
+     "score": 13
     }
    },
    {
     "id": "401873117",
     "date": "2026-12-13T18:00Z",
-    "status": "upcoming",
-    "detail": "12/13 - 1:00 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "DET",
-     "score": null
+     "score": 31
     },
     "away": {
      "team": "TEN",
-     "score": null
+     "score": 24
     }
    },
    {
     "id": "401873111",
     "date": "2026-12-13T18:00Z",
-    "status": "upcoming",
-    "detail": "12/13 - 1:00 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "MIA",
-     "score": null
+     "score": 23
     },
     "away": {
      "team": "CHI",
-     "score": null
+     "score": 29
     }
    },
    {
     "id": "401873112",
     "date": "2026-12-13T18:00Z",
-    "status": "upcoming",
-    "detail": "12/13 - 1:00 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "NYJ",
-     "score": null
+     "score": 22
     },
     "away": {
      "team": "DEN",
-     "score": null
+     "score": 24
     }
    },
    {
     "id": "401873114",
     "date": "2026-12-13T18:00Z",
-    "status": "upcoming",
-    "detail": "12/13 - 1:00 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "PHI",
-     "score": null
+     "score": 0
     },
     "away": {
      "team": "IND",
-     "score": null
+     "score": 27
     }
    },
    {
     "id": "401873113",
     "date": "2026-12-13T18:00Z",
-    "status": "upcoming",
-    "detail": "12/13 - 1:00 PM EST",
+    "status": "final",
+    "detail": "Final/OT",
     "home": {
      "team": "WSH",
-     "score": null
+     "score": 22
     },
     "away": {
      "team": "HOU",
-     "score": null
+     "score": 19
     }
    },
    {
     "id": "401873115",
     "date": "2026-12-13T18:00Z",
-    "status": "upcoming",
-    "detail": "12/13 - 1:00 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "CAR",
-     "score": null
+     "score": 52
     },
     "away": {
      "team": "NO",
-     "score": null
+     "score": 35
     }
    },
    {
     "id": "401873116",
     "date": "2026-12-13T18:00Z",
-    "status": "upcoming",
-    "detail": "12/13 - 1:00 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "BAL",
-     "score": null
+     "score": 32
     },
     "away": {
      "team": "TB",
-     "score": null
+     "score": 33
     }
    },
    {
     "id": "401873118",
     "date": "2026-12-13T21:05Z",
-    "status": "upcoming",
-    "detail": "12/13 - 4:05 PM EST",
+    "status": "live",
+    "detail": "13:52 - 2nd",
     "home": {
      "team": "LV",
-     "score": null
+     "score": 3
     },
     "away": {
      "team": "LAC",
-     "score": null
+     "score": 14
     }
    },
    {
     "id": "401873120",
     "date": "2026-12-13T21:25Z",
-    "status": "upcoming",
-    "detail": "12/13 - 4:25 PM EST",
+    "status": "live",
+    "detail": "6:54 - 1st",
     "home": {
      "team": "SF",
-     "score": null
+     "score": 0
     },
     "away": {
      "team": "LAR",
-     "score": null
+     "score": 3
     }
    },
    {
     "id": "401873121",
     "date": "2026-12-13T21:25Z",
-    "status": "upcoming",
-    "detail": "12/13 - 4:25 PM EST",
+    "status": "live",
+    "detail": "5:20 - 1st",
     "home": {
      "team": "SEA",
-     "score": null
+     "score": 7
     },
     "away": {
      "team": "NYG",
-     "score": null
+     "score": 0
     }
    },
    {
