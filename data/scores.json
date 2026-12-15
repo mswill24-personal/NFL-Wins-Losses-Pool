@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:18:49.251Z",
+ "updated": "2026-12-15T12:02:25.853Z",
  "season": 2026,
  "currentWeek": 14,
  "weeks": {
@@ -2931,15 +2931,15 @@
    {
     "id": "401873123",
     "date": "2026-12-15T01:15Z",
-    "status": "upcoming",
-    "detail": "12/14 - 8:15 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "JAX",
-     "score": null
+     "score": 27
     },
     "away": {
      "team": "PIT",
-     "score": null
+     "score": 9
     }
    }
   ]
