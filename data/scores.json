@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T12:02:25.853Z",
+ "updated": "2026-12-16T05:58:44.568Z",
  "season": 2026,
- "currentWeek": 14,
+ "currentWeek": 15,
  "weeks": {
   "1": [
    {
@@ -2940,6 +2940,232 @@
     "away": {
      "team": "PIT",
      "score": 9
+    }
+   }
+  ],
+  "15": [
+   {
+    "id": "401873124",
+    "date": "2026-12-18T01:15Z",
+    "status": "upcoming",
+    "detail": "12/17 - 8:15 PM EST",
+    "home": {
+     "team": "LAC",
+     "score": null
+    },
+    "away": {
+     "team": "SF",
+     "score": null
+    }
+   },
+   {
+    "id": "401873125",
+    "date": "2026-12-19T22:00Z",
+    "status": "upcoming",
+    "detail": "12/19 - 5:00 PM EST",
+    "home": {
+     "team": "PHI",
+     "score": null
+    },
+    "away": {
+     "team": "SEA",
+     "score": null
+    }
+   },
+   {
+    "id": "401873126",
+    "date": "2026-12-20T01:20Z",
+    "status": "upcoming",
+    "detail": "12/19 - 8:20 PM EST",
+    "home": {
+     "team": "BUF",
+     "score": null
+    },
+    "away": {
+     "team": "CHI",
+     "score": null
+    }
+   },
+   {
+    "id": "401873133",
+    "date": "2026-12-20T18:00Z",
+    "status": "upcoming",
+    "detail": "12/20 - 1:00 PM EST",
+    "home": {
+     "team": "GB",
+     "score": null
+    },
+    "away": {
+     "team": "MIA",
+     "score": null
+    }
+   },
+   {
+    "id": "401873131",
+    "date": "2026-12-20T18:00Z",
+    "status": "upcoming",
+    "detail": "12/20 - 1:00 PM EST",
+    "home": {
+     "team": "TEN",
+     "score": null
+    },
+    "away": {
+     "team": "IND",
+     "score": null
+    }
+   },
+   {
+    "id": "401873130",
+    "date": "2026-12-20T18:00Z",
+    "status": "upcoming",
+    "detail": "12/20 - 1:00 PM EST",
+    "home": {
+     "team": "NYG",
+     "score": null
+    },
+    "away": {
+     "team": "CLE",
+     "score": null
+    }
+   },
+   {
+    "id": "401873128",
+    "date": "2026-12-20T18:00Z",
+    "status": "upcoming",
+    "detail": "12/20 - 1:00 PM EST",
+    "home": {
+     "team": "PIT",
+     "score": null
+    },
+    "away": {
+     "team": "BAL",
+     "score": null
+    }
+   },
+   {
+    "id": "401873134",
+    "date": "2026-12-20T18:00Z",
+    "status": "upcoming",
+    "detail": "12/20 - 1:00 PM EST",
+    "home": {
+     "team": "TB",
+     "score": null
+    },
+    "away": {
+     "team": "NO",
+     "score": null
+    }
+   },
+   {
+    "id": "401873127",
+    "date": "2026-12-20T18:00Z",
+    "status": "upcoming",
+    "detail": "12/20 - 1:00 PM EST",
+    "home": {
+     "team": "WSH",
+     "score": null
+    },
+    "away": {
+     "team": "ATL",
+     "score": null
+    }
+   },
+   {
+    "id": "401873129",
+    "date": "2026-12-20T18:00Z",
+    "status": "upcoming",
+    "detail": "12/20 - 1:00 PM EST",
+    "home": {
+     "team": "CAR",
+     "score": null
+    },
+    "away": {
+     "team": "CIN",
+     "score": null
+    }
+   },
+   {
+    "id": "401873132",
+    "date": "2026-12-20T18:00Z",
+    "status": "upcoming",
+    "detail": "12/20 - 1:00 PM EST",
+    "home": {
+     "team": "HOU",
+     "score": null
+    },
+    "away": {
+     "team": "JAX",
+     "score": null
+    }
+   },
+   {
+    "id": "401873135",
+    "date": "2026-12-20T21:05Z",
+    "status": "upcoming",
+    "detail": "12/20 - 4:05 PM EST",
+    "home": {
+     "team": "ARI",
+     "score": null
+    },
+    "away": {
+     "team": "NYJ",
+     "score": null
+    }
+   },
+   {
+    "id": "401873137",
+    "date": "2026-12-20T21:25Z",
+    "status": "upcoming",
+    "detail": "12/20 - 4:25 PM EST",
+    "home": {
+     "team": "LV",
+     "score": null
+    },
+    "away": {
+     "team": "DEN",
+     "score": null
+    }
+   },
+   {
+    "id": "401873136",
+    "date": "2026-12-20T21:25Z",
+    "status": "upcoming",
+    "detail": "12/20 - 4:25 PM EST",
+    "home": {
+     "team": "LAR",
+     "score": null
+    },
+    "away": {
+     "team": "DAL",
+     "score": null
+    }
+   },
+   {
+    "id": "401873138",
+    "date": "2026-12-21T01:20Z",
+    "status": "upcoming",
+    "detail": "12/20 - 8:20 PM EST",
+    "home": {
+     "team": "MIN",
+     "score": null
+    },
+    "away": {
+     "team": "DET",
+     "score": null
+    }
+   },
+   {
+    "id": "401873139",
+    "date": "2026-12-22T01:15Z",
+    "status": "upcoming",
+    "detail": "12/21 - 8:15 PM EST",
+    "home": {
+     "team": "KC",
+     "score": null
+    },
+    "away": {
+     "team": "NE",
+     "score": null
     }
    }
   ]
