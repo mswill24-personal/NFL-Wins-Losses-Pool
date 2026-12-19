@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:43:28.765Z",
+ "updated": "2026-12-19T23:54:22.705Z",
  "season": 2026,
  "currentWeek": 15,
  "weeks": {
@@ -2961,15 +2961,15 @@
    {
     "id": "401873125",
     "date": "2026-12-19T22:00Z",
-    "status": "upcoming",
-    "detail": "12/19 - 5:00 PM EST",
+    "status": "live",
+    "detail": "1:56 - 3rd",
     "home": {
      "team": "PHI",
-     "score": null
+     "score": 17
     },
     "away": {
      "team": "SEA",
-     "score": null
+     "score": 9
     }
    },
    {
