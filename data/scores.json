@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:22:02.363Z",
+ "updated": "2026-12-21T00:25:38.211Z",
  "season": 2026,
  "currentWeek": 15,
  "weeks": {
@@ -2989,11 +2989,11 @@
    {
     "id": "401873133",
     "date": "2026-12-20T18:00Z",
-    "status": "live",
-    "detail": "0:37 - 2nd",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "GB",
-     "score": 14
+     "score": 28
     },
     "away": {
      "team": "MIA",
@@ -3003,141 +3003,141 @@
    {
     "id": "401873131",
     "date": "2026-12-20T18:00Z",
-    "status": "live",
-    "detail": "4:51 - 2nd",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "TEN",
      "score": 20
     },
     "away": {
      "team": "IND",
-     "score": 0
+     "score": 14
     }
    },
    {
     "id": "401873130",
     "date": "2026-12-20T18:00Z",
-    "status": "live",
-    "detail": "0:51 - 2nd",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "NYG",
-     "score": 0
+     "score": 21
     },
     "away": {
      "team": "CLE",
-     "score": 10
+     "score": 13
     }
    },
    {
     "id": "401873128",
     "date": "2026-12-20T18:00Z",
-    "status": "live",
-    "detail": "2:00 - 2nd",
+    "status": "final",
+    "detail": "Final/OT",
     "home": {
      "team": "PIT",
-     "score": 3
+     "score": 13
     },
     "away": {
      "team": "BAL",
-     "score": 7
+     "score": 13
     }
    },
    {
     "id": "401873134",
     "date": "2026-12-20T18:00Z",
-    "status": "live",
-    "detail": "0:18 - 2nd",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "TB",
-     "score": 10
+     "score": 20
     },
     "away": {
      "team": "NO",
-     "score": 3
+     "score": 32
     }
    },
    {
     "id": "401873127",
     "date": "2026-12-20T18:00Z",
-    "status": "live",
-    "detail": "Halftime",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "WSH",
-     "score": 7
+     "score": 21
     },
     "away": {
      "team": "ATL",
-     "score": 0
+     "score": 22
     }
    },
    {
     "id": "401873129",
     "date": "2026-12-20T18:00Z",
-    "status": "live",
-    "detail": "2:26 - 2nd",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "CAR",
-     "score": 24
+     "score": 45
     },
     "away": {
      "team": "CIN",
-     "score": 10
+     "score": 20
     }
    },
    {
     "id": "401873132",
     "date": "2026-12-20T18:00Z",
-    "status": "live",
-    "detail": "5:41 - 2nd",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "HOU",
-     "score": 0
+     "score": 10
     },
     "away": {
      "team": "JAX",
-     "score": 6
+     "score": 16
     }
    },
    {
     "id": "401873135",
     "date": "2026-12-20T21:05Z",
-    "status": "upcoming",
-    "detail": "12/20 - 4:05 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "ARI",
-     "score": null
+     "score": 14
     },
     "away": {
      "team": "NYJ",
-     "score": null
+     "score": 35
     }
    },
    {
     "id": "401873137",
     "date": "2026-12-20T21:25Z",
-    "status": "upcoming",
-    "detail": "12/20 - 4:25 PM EST",
+    "status": "live",
+    "detail": "0:29 - 4th",
     "home": {
      "team": "LV",
-     "score": null
+     "score": 30
     },
     "away": {
      "team": "DEN",
-     "score": null
+     "score": 31
     }
    },
    {
     "id": "401873136",
     "date": "2026-12-20T21:25Z",
-    "status": "upcoming",
-    "detail": "12/20 - 4:25 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "LAR",
-     "score": null
+     "score": 30
     },
     "away": {
      "team": "DAL",
-     "score": null
+     "score": 23
     }
    },
    {
