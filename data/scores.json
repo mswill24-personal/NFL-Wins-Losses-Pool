@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:41:28.726Z",
+ "updated": "2026-12-25T18:45:22.463Z",
  "season": 2026,
  "currentWeek": 16,
  "weeks": {
@@ -3187,15 +3187,15 @@
    {
     "id": "401873141",
     "date": "2026-12-25T18:00Z",
-    "status": "upcoming",
-    "detail": "12/25 - 1:00 PM EST",
+    "status": "live",
+    "detail": "15:00 - 2nd",
     "home": {
      "team": "CHI",
-     "score": null
+     "score": 7
     },
     "away": {
      "team": "GB",
-     "score": null
+     "score": 0
     }
    },
    {
