@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:09:39.455Z",
+ "updated": "2026-12-26T21:56:28.931Z",
  "season": 2026,
  "currentWeek": 16,
  "weeks": {
@@ -3229,15 +3229,15 @@
    {
     "id": "401873145",
     "date": "2026-12-26T21:30Z",
-    "status": "upcoming",
-    "detail": "12/26 - 4:30 PM EST",
+    "status": "live",
+    "detail": "4:09 - 1st",
     "home": {
      "team": "IND",
-     "score": null
+     "score": 6
     },
     "away": {
      "team": "CIN",
-     "score": null
+     "score": 7
     }
    },
    {
