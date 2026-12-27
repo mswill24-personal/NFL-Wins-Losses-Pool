@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:52:37.133Z",
+ "updated": "2026-12-27T19:50:24.103Z",
  "season": 2026,
  "currentWeek": 16,
  "weeks": {
@@ -3257,85 +3257,85 @@
    {
     "id": "401873146",
     "date": "2026-12-27T18:00Z",
-    "status": "upcoming",
-    "detail": "12/27 - 1:00 PM EST",
+    "status": "live",
+    "detail": "11:57 - 3rd",
     "home": {
      "team": "ATL",
-     "score": null
+     "score": 6
     },
     "away": {
      "team": "TB",
-     "score": null
+     "score": 20
     }
    },
    {
     "id": "401873150",
     "date": "2026-12-27T18:00Z",
-    "status": "upcoming",
-    "detail": "12/27 - 1:00 PM EST",
+    "status": "live",
+    "detail": "12:11 - 3rd",
     "home": {
      "team": "MIA",
-     "score": null
+     "score": 7
     },
     "away": {
      "team": "LAC",
-     "score": null
+     "score": 12
     }
    },
    {
     "id": "401873148",
     "date": "2026-12-27T18:00Z",
-    "status": "upcoming",
-    "detail": "12/27 - 1:00 PM EST",
+    "status": "live",
+    "detail": "13:55 - 3rd",
     "home": {
      "team": "NO",
-     "score": null
+     "score": 21
     },
     "away": {
      "team": "ARI",
-     "score": null
+     "score": 16
     }
    },
    {
     "id": "401873151",
     "date": "2026-12-27T18:00Z",
-    "status": "upcoming",
-    "detail": "12/27 - 1:00 PM EST",
+    "status": "live",
+    "detail": "12:27 - 3rd",
     "home": {
      "team": "NYJ",
-     "score": null
+     "score": 17
     },
     "away": {
      "team": "NE",
-     "score": null
+     "score": 0
     }
    },
    {
     "id": "401873144",
     "date": "2026-12-27T18:00Z",
-    "status": "upcoming",
-    "detail": "12/27 - 1:00 PM EST",
+    "status": "live",
+    "detail": "11:35 - 3rd",
     "home": {
      "team": "PIT",
-     "score": null
+     "score": 0
     },
     "away": {
      "team": "CAR",
-     "score": null
+     "score": 7
     }
    },
    {
     "id": "401873149",
     "date": "2026-12-27T18:00Z",
-    "status": "upcoming",
-    "detail": "12/27 - 1:00 PM EST",
+    "status": "live",
+    "detail": "10:50 - 3rd",
     "home": {
      "team": "BAL",
-     "score": null
+     "score": 13
     },
     "away": {
      "team": "CLE",
-     "score": null
+     "score": 6
     }
    },
    {
