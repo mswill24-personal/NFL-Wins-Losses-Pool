@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:56:28.931Z",
+ "updated": "2026-12-27T05:52:37.133Z",
  "season": 2026,
  "currentWeek": 16,
  "weeks": {
@@ -3229,29 +3229,29 @@
    {
     "id": "401873145",
     "date": "2026-12-26T21:30Z",
-    "status": "live",
-    "detail": "4:09 - 1st",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "IND",
-     "score": 6
+     "score": 23
     },
     "away": {
      "team": "CIN",
-     "score": 7
+     "score": 41
     }
    },
    {
     "id": "401873147",
     "date": "2026-12-27T01:00Z",
-    "status": "upcoming",
-    "detail": "12/26 - 8:00 PM EST",
+    "status": "final",
+    "detail": "Final",
     "home": {
      "team": "MIN",
-     "score": null
+     "score": 10
     },
     "away": {
      "team": "WSH",
-     "score": null
+     "score": 17
     }
    },
    {
