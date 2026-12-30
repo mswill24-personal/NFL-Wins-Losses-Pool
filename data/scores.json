@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T07:15:49.761Z",
+ "updated": "2026-12-30T06:38:49.452Z",
  "season": 2026,
- "currentWeek": 16,
+ "currentWeek": 17,
  "weeks": {
   "1": [
    {
@@ -3392,6 +3392,232 @@
     "away": {
      "team": "NYG",
      "score": 10
+    }
+   }
+  ],
+  "17": [
+   {
+    "id": "401873156",
+    "date": "2027-01-01T01:15Z",
+    "status": "upcoming",
+    "detail": "12/31 - 8:15 PM EST",
+    "home": {
+     "team": "CIN",
+     "score": null
+    },
+    "away": {
+     "team": "BAL",
+     "score": null
+    }
+   },
+   {
+    "id": "401873160",
+    "date": "2027-01-02T21:30Z",
+    "status": "upcoming",
+    "detail": "1/2 - 4:30 PM EST",
+    "home": {
+     "team": "JAX",
+     "score": null
+    },
+    "away": {
+     "team": "WSH",
+     "score": null
+    }
+   },
+   {
+    "id": "401873158",
+    "date": "2027-01-03T01:00Z",
+    "status": "upcoming",
+    "detail": "1/2 - 8:00 PM EST",
+    "home": {
+     "team": "LAC",
+     "score": null
+    },
+    "away": {
+     "team": "KC",
+     "score": null
+    }
+   },
+   {
+    "id": "401873164",
+    "date": "2027-01-03T18:00Z",
+    "status": "upcoming",
+    "detail": "1/3 - 1:00 PM EST",
+    "home": {
+     "team": "ATL",
+     "score": null
+    },
+    "away": {
+     "team": "NO",
+     "score": null
+    }
+   },
+   {
+    "id": "401873162",
+    "date": "2027-01-03T18:00Z",
+    "status": "upcoming",
+    "detail": "1/3 - 1:00 PM EST",
+    "home": {
+     "team": "CLE",
+     "score": null
+    },
+    "away": {
+     "team": "IND",
+     "score": null
+    }
+   },
+   {
+    "id": "401873165",
+    "date": "2027-01-03T18:00Z",
+    "status": "upcoming",
+    "detail": "1/3 - 1:00 PM EST",
+    "home": {
+     "team": "DAL",
+     "score": null
+    },
+    "away": {
+     "team": "NYG",
+     "score": null
+    }
+   },
+   {
+    "id": "401873166",
+    "date": "2027-01-03T18:00Z",
+    "status": "upcoming",
+    "detail": "1/3 - 1:00 PM EST",
+    "home": {
+     "team": "TEN",
+     "score": null
+    },
+    "away": {
+     "team": "PIT",
+     "score": null
+    }
+   },
+   {
+    "id": "401873161",
+    "date": "2027-01-03T18:00Z",
+    "status": "upcoming",
+    "detail": "1/3 - 1:00 PM EST",
+    "home": {
+     "team": "MIA",
+     "score": null
+    },
+    "away": {
+     "team": "BUF",
+     "score": null
+    }
+   },
+   {
+    "id": "401873163",
+    "date": "2027-01-03T18:00Z",
+    "status": "upcoming",
+    "detail": "1/3 - 1:00 PM EST",
+    "home": {
+     "team": "NYJ",
+     "score": null
+    },
+    "away": {
+     "team": "MIN",
+     "score": null
+    }
+   },
+   {
+    "id": "401873159",
+    "date": "2027-01-03T18:00Z",
+    "status": "upcoming",
+    "detail": "1/3 - 1:00 PM EST",
+    "home": {
+     "team": "TB",
+     "score": null
+    },
+    "away": {
+     "team": "LAR",
+     "score": null
+    }
+   },
+   {
+    "id": "401873167",
+    "date": "2027-01-03T18:00Z",
+    "status": "upcoming",
+    "detail": "1/3 - 1:00 PM EST",
+    "home": {
+     "team": "CAR",
+     "score": null
+    },
+    "away": {
+     "team": "SEA",
+     "score": null
+    }
+   },
+   {
+    "id": "401873168",
+    "date": "2027-01-03T21:05Z",
+    "status": "upcoming",
+    "detail": "1/3 - 4:05 PM EST",
+    "home": {
+     "team": "ARI",
+     "score": null
+    },
+    "away": {
+     "team": "LV",
+     "score": null
+    }
+   },
+   {
+    "id": "401873169",
+    "date": "2027-01-03T21:25Z",
+    "status": "upcoming",
+    "detail": "1/3 - 4:25 PM EST",
+    "home": {
+     "team": "CHI",
+     "score": null
+    },
+    "away": {
+     "team": "DET",
+     "score": null
+    }
+   },
+   {
+    "id": "401873170",
+    "date": "2027-01-03T21:25Z",
+    "status": "upcoming",
+    "detail": "1/3 - 4:25 PM EST",
+    "home": {
+     "team": "SF",
+     "score": null
+    },
+    "away": {
+     "team": "PHI",
+     "score": null
+    }
+   },
+   {
+    "id": "401873157",
+    "date": "2027-01-04T01:20Z",
+    "status": "upcoming",
+    "detail": "1/3 - 8:20 PM EST",
+    "home": {
+     "team": "NE",
+     "score": null
+    },
+    "away": {
+     "team": "DEN",
+     "score": null
+    }
+   },
+   {
+    "id": "401873171",
+    "date": "2027-01-05T01:15Z",
+    "status": "upcoming",
+    "detail": "1/4 - 8:15 PM EST",
+    "home": {
+     "team": "GB",
+     "score": null
+    },
+    "away": {
+     "team": "HOU",
+     "score": null
     }
    }
   ]
